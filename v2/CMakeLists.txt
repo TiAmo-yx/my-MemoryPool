@@ -39,7 +39,7 @@ target_link_libraries(unit_test PRIVATE Threads::Threads)
 target_link_libraries(perf_test PRIVATE Threads::Threads)
 
 # 添加测试命令
-add_custom_target(test
+add_custom_target(my_test
     COMMAND ./unit_test
     DEPENDS unit_test
 )
